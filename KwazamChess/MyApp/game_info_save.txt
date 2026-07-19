@@ -1,0 +1,1 @@
+current_player:1,switch_turn_check:1
